@@ -1,15 +1,23 @@
-# UI/UX Project 3 – GreenBasket - UI/UX Design
+# UI/UX Project 3 - GreenBasket – Organic Food Delivery App
 
-This is my UI/UX internship project completed at Decodes Labs.
+GreenBasket is a UI/UX design project created during my internship at Decodes Labs.
+
+## Project Overview
+This mobile app is designed to provide a simple and seamless organic grocery shopping experience with a clean, modern, and user-friendly interface.
+
+## Screens
+- Style Guide
+- Splash Screen
+- Product Listing
+- Product Details
 
 ## Tools Used
 - Figma
-- UI Design
-- Wireframing
-- Prototyping
 
-## Screens
-- Style Tile
-- Splash Screen
-- Product List
-- Product Details
+## Design Focus
+- User-Centered Design
+- Visual Hierarchy
+- Consistent Design System
+- Clean and Modern Interface
+
+This project was created as part of my UI/UX Internship at Decodes Labs to enhance my skills in mobile app interface design and prototyping.
