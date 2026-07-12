@@ -1,4 +1,4 @@
-# GreenBasket - UI/UX Design
+# UI/UX Project 3 – GreenBasket - UI/UX Design
 
 This is my UI/UX internship project completed at Decodes Labs.
 
